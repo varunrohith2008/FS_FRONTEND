@@ -1,0 +1,77 @@
+FRONTEND TOPICS : 
+
+(HTML)
+
+1. Introduction , Basic Structure (DOCTYPE , HTML , Head , Body) , Root Elements , Container Elements , Child Elements)
+2. Block-Line VS Inline Elements , Common Tags (p,h1-h6 , div , span , etc.)
+3. Semantic Tags
+4. Attribute
+5. HTML Forms : Input types , Labels , Placeholders , Required , Basic form Validation
+6. HTML Table
+7. HTML Meta Tags and SEO Web Page Making. 
+
+(CSS)
+
+8.  CSS Intro
+9.  Box Model : Margin , Padding , Border , Content
+10. Flexbox Basics : Display flex , Justify-Content , Align-items , Flex-direction , gap.
+11. Grid System
+12. Colours , Backgrounds , Fonts , Text Styles.
+13. CSS Units (px, em , rem , % , vh , vw) , Responsive basics (media Queries)
+14. CSS - Transitions , Hover Effects. 
+
+(JAVASCRIPT)
+
+15. JS Introduction , Script Tags , console.log , Comments.
+16. Variables (var, let, const) , Data Types , Operators
+17. Conditions (if-else , switch)
+18. Loops (for, while , do-while), Break & Continue. 
+19. Functions (declaration , expression , arrow) , Parameters , Return , Scope
+20. Array Basics (push, pop, shift, unshift), Looping Through Arrays 
+21. Array Advanced (map , filter , reduce , find , includes)
+22. Object Creation , properties , methods. 
+23. DOM Basics : getElementById, querySelector, innerHTML, textContent, style Changes
+24. DOM Events : click , input , submit , addEventListener
+25. ES6 Basics : let , const , template literals , default parameters 
+26.        ES6 : Destructuring , Spread & Rest Operators
+27.        ES6 : Arrow Functions , Classes Basics
+28. Synchronous VS Asynchronous JavaScript , setTimeout , setInterval
+29. Callback , Promises , then(), try() , catch()
+30. Async / Await
+31. Local Storage & Session Storage.
+
+(BOOTSTRAP)
+
+32. Introduction to Bootstrap , Bootstrap containers & Grid systems , Typography & Utilities
+33. Navbar & Navigation , Common Components , Forms & Input Groups. 
+34. Responsive Design Techniques , Modals , Carousel , and Collapse , Customization.
+
+(REACT)
+
+35. What is React? , Setup project (Vite) , FIle Structure , Introduction to JSX
+36. Components : Functional components , props , children
+37. useState Hook, Event Handling
+38. Conditional Rendering , Lists & Keys
+39. Forms Handling in React (Controlled Components)
+40. useEffect Hook (basic usage , dependencies)
+41. React Router DOM : Installation , Browser Router , Routes , Route , Link.
+
+(TAILWIND)
+
+42. UI Stylinng : Tailwind CSS basics , usage in React 
+43. Styling with MIUI ( Material UI) , Basic Components
+44. Redux basics : store actions , reducers (overview only)
+
+
+(SQL)
+
+45. SQL - DDL
+46. SQL - DML and Constrains
+47. SQL - DQL 
+48. Aggregation & Sorting
+49. Joins + Normalization
+50. Subqueries
+51. Triggers (Basics)      
+
+
+ 
